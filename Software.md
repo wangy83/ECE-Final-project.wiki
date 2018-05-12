@@ -11,4 +11,4 @@ _The code takes reading in 4 assigned pings for LEDS,each LEDS are individually 
 _When the LEDS finished blinking,the button code detect whether the user press the right LED button and set up different situation,whether the game will go on to the next level,or a lose and reset the game_
 
 **Buzzer**
-Assign different play tones for LEDS
+_Assign different play tones for LEDS_
