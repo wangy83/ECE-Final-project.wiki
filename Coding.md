@@ -1,4 +1,5 @@
 **To light up the LED randomly**
+
 `if (game_on == 0){
 for(i=0; i<n_levels; i=i+1){
         n_array[i]=0;
